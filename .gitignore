@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+target/
+dist/
+.vite/
+
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml

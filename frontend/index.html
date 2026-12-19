@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="OpenSwap AI — discover free, open-source, self-hosted alternatives to paid AI tools like Claude, ChatGPT, Midjourney, Cursor, ElevenLabs, and more." />
+    <title>OpenSwap AI — Free Open-Source Alternatives to Paid AI Tools</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('openswap-theme') === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('light', theme === 'light');
+          root.style.colorScheme = theme;
+          root.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
